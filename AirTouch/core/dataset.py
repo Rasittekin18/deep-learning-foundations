@@ -77,11 +77,15 @@ def load_course_dataset(data_dir: Path = None):
     """
     Kurs klasöründeki veya proje verisindeki X.npy ve Y.npy dosyalarını yükler.
     """
-    possible_paths = [
+    possible_paths = []
+    if data_dir is not None:
+        possible_paths.append(Path(data_dir))
+    possible_paths.extend([
+        ROOT_DIR.parent / "5-Deep_Learning",
+        DATA_DIR,
         Path("4-Logistic Regression ok/kodlar"),
         Path("5-Artificial Neural Network ( Yapay Sinir Ağları ) ok/kodlar"),
-        DATA_DIR
-    ]
+    ])
     
     x_path, y_path = None, None
     for p in possible_paths:
