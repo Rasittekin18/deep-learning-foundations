@@ -7,6 +7,7 @@
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-FF6F00?logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-Deep%20Learning-D00000?logo=keras&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?logo=jupyter&logoColor=white)
+[![CI](https://github.com/Rasittekin18/deep-learning-foundations/actions/workflows/ci.yml/badge.svg)](https://github.com/Rasittekin18/deep-learning-foundations/actions/workflows/ci.yml)
 ![License](https://img.shields.io/badge/License-MIT-teal)
 
 <br/>
