@@ -12,22 +12,26 @@ It removes Gaussian noise from handwritten digit images using a learnable kernel
 - Shows kernel distribution and 3D surface plot of the learned filter.
 
 📂 Project Structure 
-mnist-trainable-denoiser/
-│── mnist_denoiser.py     # Main training and evaluation script
+MNIST-Trainable-Denoiser/
+│── Model1.ipynb          # Learnable single-kernel denoising notebook
+│── Model2.ipynb          # Extended denoising architecture & evaluation notebook
 │── README.md             # Project description
 │── requirements.txt      # Dependencies
-│── results/              # (Optional) save images or figures
 
 🔧 Installation
 - Clone the repository and install dependencies: 
 
-- git clone https://github.com/Rasittekin18/mnist-trainable-denoiser.git
-- cd mnist-trainable-denoiser
-- pip install -r requirements.txt
+```bash
+git clone https://github.com/Rasittekin18/deep-learning-foundations.git
+cd deep-learning-foundations/MNIST-Trainable-Denoiser
+pip install -r requirements.txt
+```
 
 ▶️ Usage
-- Run the script to train the kernel and visualize results:
-- python mnist_denoiser.py
+- Launch Jupyter and run `Model1.ipynb` or `Model2.ipynb`:
+```bash
+jupyter notebook
+```
 
 - Training uses the first 1000 MNIST images by default.
 - Loss graph, kernel visualization, histogram, 3D surface, and sample image comparisons are generated automatically.
